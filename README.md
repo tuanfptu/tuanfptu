@@ -8,7 +8,7 @@ Robot Learning Engineer
 
 ## About
 
-Currently interning at **VinRobotics – Motion Control**, working on imitation learning, reinforcement learning for robotic manipulation.
+Currently interning at **VinRobotics – Motion Control**, working on VLA, imitation learning, reinforcement learning for robotic manipulation.
 
 Background in CV, RL, and Multimodal AI research.
 
