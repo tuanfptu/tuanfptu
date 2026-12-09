@@ -23,7 +23,7 @@ Background in CV, RL, and Multimodal AI research.
 
 ## Technical Focus
 
-**Robotics:** Robot Learning · Vision-Action · Imitation Learning · ROS 2 · MuJoCo
+**Robotics:** Robot Learning · VLA · Imitation Learning · ROS 2 · MuJoCo
 
 **AI/ML:** PyTorch · Computer Vision · Deep Learning · Vision-Language Models
 
